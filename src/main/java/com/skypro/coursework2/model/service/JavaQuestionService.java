@@ -3,12 +3,14 @@ package com.skypro.coursework2.model.service;
 import com.skypro.coursework2.model.exceptions.IncorrectCallGetRandomQuestionBCQuestionServiceEmpty;
 import com.skypro.coursework2.model.repository.JavaQuestionRepository;
 import com.skypro.coursework2.model.unit.Question;
+import org.springframework.beans.factory.annotation.Qualifier;
 import org.springframework.stereotype.Service;
 
 import java.util.Collection;
 import java.util.Random;
 
 @Service
+@Qualifier("javaQuestionService")
 public class JavaQuestionService implements QuestionService {
     private final JavaQuestionRepository javaQuestionRepository;
 
